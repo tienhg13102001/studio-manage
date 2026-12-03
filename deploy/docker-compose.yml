@@ -36,6 +36,7 @@ services:
     command: ['node', 'dist/app.js']
     volumes:
       - ./backend:/app:ro
+      - ./frontend:/frontend:ro
     env_file:
       - ./.env
     environment:
