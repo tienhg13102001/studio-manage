@@ -9,3 +9,4 @@ dist/
 .deploy.env
 .env.production*
 !.env.production.example
+.playwright-mcp/
